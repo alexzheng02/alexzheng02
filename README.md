@@ -1,5 +1,8 @@
 ## Hello :3
-
+Computer Science & Applied Mathematics and Statistics 
+Python, pandas, scikit-learn, matplotlib
+learning ML 🌱
+stony brook university
 <!--
 **alexzheng02/alexzheng02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
